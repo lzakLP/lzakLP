@@ -25,9 +25,6 @@
   <a href="mailto:izakplopes04@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-303740?style=flat-square&amp;logo=gmail&amp;logoColor=CBBFAE" alt="Email me at izakplopes04@gmail.com" height="32" />
   </a>
-  <a href="https://instagram.com/isgabs._/">
-    <img src="https://img.shields.io/badge/Instagram-303740?style=flat-square&amp;logo=instagram&amp;logoColor=CBBFAE" alt="Find me on Instagram" height="32" />
-  </a>
 
 </div>
 
